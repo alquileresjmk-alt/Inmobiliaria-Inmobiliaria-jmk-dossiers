@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es-CR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alquileres por menos de ₡500.000 | Revista Inmobiliaria JMK®</title>
+<meta name="description" content="Hojee la revista de Inmobiliaria JMK®: 44 alquileres por menos de ₡500.000 al mes en San José, Heredia, Cartago y Guanacaste.">
+<meta property="og:title" content="Alquileres por menos de ₡500.000 | Inmobiliaria JMK®">
+<meta property="og:description" content="44 alquileres por menos de ₡500.000 al mes. Hojee la revista y agende su visita por WhatsApp.">
+<meta property="og:image" content="https://alquileresjmk-alt.github.io/Inmobiliaria-Inmobiliaria-jmk-dossiers/revista-alquileres-menos-500mil/assets/portada-social.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#17183E">
+<link rel="icon" href="assets/logo-jmk.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="https://realestatejmk.com" aria-label="Inmobiliaria JMK, sitio principal">
+    <img src="assets/logo-jmk.png" alt="" width="40" height="44">
+    <span>Inmobiliaria <b>JMK®</b></span>
+  </a>
+  <a class="btn btn-wa small" href="https://wa.me/50660190789?text=Hola%2C%20vi%20la%20revista%20de%20alquileres%20por%20menos%20de%20%E2%82%A1500.000" target="_blank" rel="noopener">WhatsApp</a>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="kicker">Revista de alquileres · Inmobiliaria JMK®</p>
+    <h1>Alquileres por menos de <span>₡500.000</span> al mes</h1>
+    <p class="lead"><b id="hero-count">44</b> propiedades listas para alquilar. Hojee la revista página por página y agende su visita por WhatsApp.</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="#revista">Hojear la revista</a>
+      <a class="btn btn-ghost" href="#listado">Ver listado</a>
+    </div>
+    <ul class="stats">
+      <li><b id="stat-min">₡250.000</b><span>desde</span></li>
+      <li><b id="stat-n">44</b><span>propiedades</span></li>
+      <li><b id="stat-zones">—</b><span>zonas</span></li>
+    </ul>
+  </div>
+  <div class="hero-stack" aria-hidden="true">
+    <img id="stack-1" alt="">
+    <img id="stack-2" alt="">
+    <img id="stack-3" alt="">
+  </div>
+</section>
+
+<section id="revista" class="mag-section" aria-label="Revista">
+  <div class="mag-head">
+    <h2>La revista</h2>
+    <p>Arrastre la esquina de la página, deslice en el celular o use las flechas.</p>
+  </div>
+  <div class="mag-stage">
+    <button class="nav-btn" id="prev" aria-label="Página anterior">‹</button>
+    <div class="book-wrap"><div id="book"></div></div>
+    <button class="nav-btn" id="next" aria-label="Página siguiente">›</button>
+  </div>
+  <div class="mag-bar">
+    <span id="page-label">Portada</span>
+    <select id="page-select" aria-label="Ir a la página"></select>
+  </div>
+  <div class="caption" id="caption" hidden>
+    <div>
+      <p class="cap-loc" id="cap-loc"></p>
+      <h3 id="cap-title"></h3>
+      <p class="cap-price" id="cap-price"></p>
+    </div>
+    <div class="cap-actions">
+      <a class="btn btn-gold" id="cap-ficha" target="_blank" rel="noopener">Ver fotos y detalles</a>
+      <a class="btn btn-wa" id="cap-wa" target="_blank" rel="noopener">Agendar visita</a>
+    </div>
+  </div>
+</section>
+
+<section id="listado" class="list-section">
+  <div class="list-head">
+    <h2>Todas las propiedades</h2>
+    <div class="filters" role="group" aria-label="Filtrar por precio">
+      <button class="chip active" data-max="500000" data-min="0">Todas</button>
+      <button class="chip" data-min="0" data-max="400000">Hasta ₡400.000</button>
+      <button class="chip" data-min="400001" data-max="450000">₡400.001 – ₡450.000</button>
+      <button class="chip" data-min="450001" data-max="500000">₡450.001 – ₡500.000</button>
+    </div>
+    <input type="search" id="search" placeholder="Buscar por zona, edificio o número" aria-label="Buscar">
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>No hay propiedades con ese filtro.</p>
+</section>
+
+<footer class="footer">
+  <div class="f-brand">
+    <img src="assets/logo-jmk.png" alt="Inmobiliaria JMK" width="56" height="61">
+    <div>
+      <b>Inmobiliaria JMK®</b>
+      <span>Servicios Inmobiliarios Real Estate JMK S.R.L.</span>
+      <span>Sabana Sur, Edificio Vistas del Parque, Piso 3, San José</span>
+    </div>
+  </div>
+  <ul class="f-links">
+    <li><a href="https://wa.me/50660190789" target="_blank" rel="noopener">WhatsApp +506 6019-0789</a></li>
+    <li><a href="mailto:info@realestatejmk.com">info@realestatejmk.com</a></li>
+    <li><a href="https://www.inmobiliariajmk.com" target="_blank" rel="noopener">www.inmobiliariajmk.com</a></li>
+    <li><a href="https://linktr.ee/inmobiliariajmk" target="_blank" rel="noopener">Redes sociales</a></li>
+  </ul>
+  <p class="f-note" id="rate-note"></p>
+</footer>
+
+<script src="catalogo.js"></script>
+<script src="vendor/page-flip.browser.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
